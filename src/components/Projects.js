@@ -11,9 +11,6 @@ function Projects() {
                     title="Portfolio Website"
                     description="Personal portfolio built using React and CSS."
 
-                    liveLink="https://jesima-react-portfolio.netlify.app/"
-                    linkText="Live Demo"
-
                     githubLink="https://github.com/jesimabegam31/portfolio-jc"
                     
                     

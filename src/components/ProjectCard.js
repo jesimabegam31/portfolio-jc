@@ -4,24 +4,27 @@ function ProjectCard({ title, description, liveLink, githubLink }) {
       <h3>{title}</h3>
       <p>{description}</p>
 
-      <div className="project-links">
+      {liveLink && (
         <a
           href={liveLink}
           target="_blank"
           rel="noopener noreferrer"
+          className="btn live-btn"
         >
-          Live Demo
+          <i className="fa-solid fa-globe"></i>
+          <span> Live Demo</span>
         </a>
-      
-        <a
-          href={githubLink}
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          View on GitHub
-        </a>
-      
-      </div>
+      )}
+
+      <a
+        href={githubLink}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="btn github-btn"
+      >
+        <i className="fa-brands fa-github"></i>
+        <span> View on GitHub</span>
+      </a>
     </div>
   );
 }
